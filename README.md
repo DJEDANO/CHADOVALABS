@@ -1,2 +1,6 @@
-# CHADOVALABS
-Personnaliser un thème ou template existant pour répondre aux besoins d’un projet (j'ai choisi le template bizland de bootstrap)
+Thanks for downloading this template!
+
+Template Name: BizLand
+Template URL: https://bootstrapmade.com/bizland-bootstrap-business-template/
+Author: BootstrapMade.com
+License: https://bootstrapmade.com/license/
